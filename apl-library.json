@@ -1,0 +1,20 @@
+{
+  "name": "nose_htmloutput",
+  "package": "nose-htmloutput",
+  "version": "1.0.0",
+  "title": "مكتبة nose_htmloutput للغة APL",
+  "description": "مكتبة nose_htmloutput للغة APL. كلمات عربية للغة APL تلف حزمة nose_htmloutput.",
+  "entry": "nose_htmloutput_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "nose-htmloutput"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "nose_htmloutput"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-nose_htmloutput"
+}
