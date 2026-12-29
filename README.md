@@ -1,3 +1,5 @@
+Last updated: 2026-12-22
+
 # مكتبة nose_htmloutput للغة APL
 
 مكتبة nose_htmloutput للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `nose_htmloutput`.
